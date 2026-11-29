@@ -457,5 +457,31 @@
     "note": "",
     "status": "new",
     "created_at": "2026-11-28T08:30:10.352Z"
+  },
+  {
+    "id": "1795946857098-3ce3e1c0",
+    "contact": {
+      "platform": "line",
+      "handle": "ゆ",
+      "phone": ""
+    },
+    "items": {
+      "hat": [
+        {
+          "style": "大兜帽",
+          "brim": "波浪",
+          "strap": "辮子款",
+          "strapEnd": "無",
+          "tone": "淺色系",
+          "color": "白",
+          "headSize": "頭圍53",
+          "depth": "額頭距離15能蓋耳朵"
+        }
+      ]
+    },
+    "depositLast5": "40608",
+    "note": "希望12/15拿到🫶",
+    "status": "new",
+    "created_at": "2026-11-29T10:07:37.098Z"
   }
 ]
