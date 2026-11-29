@@ -483,5 +483,26 @@
     "note": "希望12/15拿到🫶",
     "status": "new",
     "created_at": "2026-11-29T10:07:37.098Z"
+  },
+  {
+    "id": "1795961917668-43691e17",
+    "contact": {
+      "platform": "line",
+      "handle": "ゆ",
+      "phone": ""
+    },
+    "items": {
+      "earmuff": [
+        {
+          "style": "暖繫－軟式",
+          "tone": "淺色系",
+          "color": "棕"
+        }
+      ]
+    },
+    "depositLast5": "40608",
+    "note": "淺咖 白色邊緣 \n綁帶不用\n12/15",
+    "status": "new",
+    "created_at": "2026-11-29T14:18:37.669Z"
   }
 ]
