@@ -1933,25 +1933,6 @@
     "updated_at": "2026-11-28T11:44:08.691Z"
   },
   {
-    "id": "1795541432926-dd2c8553",
-    "name": "蛋糕",
-    "desc": "波浪款+流蘇",
-    "category": "hat",
-    "subcategory": "rabbit",
-    "price": 1500,
-    "sizes": "頭圍61cm/帽深20cm",
-    "stock": 0,
-    "note": "🌟 23",
-    "newUntil": "2026-12-03T09:54:34.105Z",
-    "created_at": "2026-11-24T17:30:32.926Z",
-    "salePrice": null,
-    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795541432956-cfcc9ece.jpg",
-    "imageFile": "1795541432956-cfcc9ece.jpg",
-    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795541434425-f1e79e76.jpg",
-    "imageFile2": "1795541434425-f1e79e76.jpg",
-    "updated_at": "2026-11-28T11:44:26.260Z"
-  },
-  {
     "id": "1795541518901-37418d3e",
     "name": "海風",
     "desc": "波浪款+流蘇",
