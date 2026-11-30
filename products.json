@@ -1530,5 +1530,23 @@
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796013718944-1ec9e127.jpg",
     "imageFile2": "1796013718944-1ec9e127.jpg",
     "updated_at": "2026-11-30T04:42:00.694Z"
+  },
+  {
+    "id": "1796014065348-371f8073",
+    "name": "毛茸茸圍巾福袋",
+    "desc": "* 手作圍巾 1 條\n* 聖誕限定吊飾 1 個\n* 隨機小物 3 件\n* 飛機盒＋紙袋包裝\n\n圍巾將從現有款式與配色中隨機挑選，實際出貨款式與顏色依庫存安排。",
+    "category": "misc",
+    "subcategory": "",
+    "price": 999,
+    "sizes": "",
+    "stock": 0,
+    "note": "",
+    "newUntil": null,
+    "created_at": "2026-11-30T04:47:45.357Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796014065367-f3f04aac.jpg",
+    "imageFile": "1796014065367-f3f04aac.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796014066826-56d85572.jpg",
+    "imageFile2": "1796014066826-56d85572.jpg"
   }
 ]
