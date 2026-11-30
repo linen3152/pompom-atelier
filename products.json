@@ -1458,25 +1458,6 @@
     "updated_at": "2026-11-29T08:09:12.225Z"
   },
   {
-    "id": "1795540538551-4bbd9d6a",
-    "name": "摩卡",
-    "desc": "長毛款+流蘇",
-    "category": "hat",
-    "subcategory": "cat",
-    "price": 1100,
-    "sizes": "頭圍56cm/帽深18cm",
-    "stock": 0,
-    "note": "貓耳 83",
-    "newUntil": "2026-12-03T09:52:42.908Z",
-    "created_at": "2026-11-24T17:15:38.551Z",
-    "salePrice": null,
-    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795540538559-b102b85c.jpg",
-    "imageFile": "1795540538559-b102b85c.jpg",
-    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795540540249-3243f084.jpg",
-    "imageFile2": "1795540540249-3243f084.jpg",
-    "updated_at": "2026-11-29T09:12:16.617Z"
-  },
-  {
     "id": "1795540723613-b3ab2cd9",
     "name": "遇",
     "desc": "波浪款+流蘇",
