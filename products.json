@@ -1382,25 +1382,6 @@
     "updated_at": "2026-11-27T08:26:55.874Z"
   },
   {
-    "id": "1794934476829-7f06fe87",
-    "name": "麻雀",
-    "desc": "長毛款+辮子",
-    "category": "hat",
-    "subcategory": "special",
-    "price": 1500,
-    "sizes": "小兜帽帽型",
-    "stock": 0,
-    "note": "🌟4",
-    "newUntil": "2026-11-26T09:35:47.489Z",
-    "created_at": "2026-11-17T16:54:36.829Z",
-    "salePrice": null,
-    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1794934476834-3a38b0fb.jpg",
-    "imageFile": "1794934476834-3a38b0fb.jpg",
-    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1794934478319-259edd5d.jpg",
-    "imageFile2": "1794934478319-259edd5d.jpg",
-    "updated_at": "2026-11-29T11:12:27.643Z"
-  },
-  {
     "id": "1794934563091-fa05d122",
     "name": "田園",
     "desc": "平款+辮子",
