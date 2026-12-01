@@ -66,5 +66,38 @@
     "note": "",
     "created_at": "2026-11-22T12:09:08.372Z",
     "updated_at": "2026-11-25T13:22:08.525Z"
+  },
+  {
+    "id": "1796141947255-625b356d",
+    "customer": {
+      "name": "林倪伊",
+      "phone": "0934146991",
+      "email": "jellypink123@gmail.com"
+    },
+    "store": {
+      "id": "287823",
+      "name": "犁耘門市"
+    },
+    "items": [
+      {
+        "id": "1796014163163-203a79fe",
+        "name": "花格包福袋",
+        "price": 999,
+        "salePrice": null,
+        "unitPrice": 999,
+        "qty": 1,
+        "note": ""
+      }
+    ],
+    "originalSubtotal": 999,
+    "discount": 0,
+    "discountLabel": "",
+    "subtotal": 999,
+    "shipping": 38,
+    "total": 1037,
+    "payment": "cod",
+    "status": "new",
+    "note": "偏愛大地色系、或粉嫩色系（淡綠、粉紅、粉紫等）",
+    "created_at": "2026-12-01T16:19:07.256Z"
   }
 ]
