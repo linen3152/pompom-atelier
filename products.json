@@ -1448,14 +1448,14 @@
     "sizes": "頭圍56cm/帽深18cm",
     "stock": 1,
     "note": "貓耳47",
-    "newUntil": "2026-12-03T09:53:21.481Z",
+    "newUntil": null,
     "created_at": "2026-11-24T17:20:47.596Z",
     "salePrice": null,
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795540847634-92cb0201.jpg",
     "imageFile": "1795540847634-92cb0201.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1795540849614-334bfefc.jpg",
     "imageFile2": "1795540849614-334bfefc.jpg",
-    "updated_at": "2026-11-26T09:53:21.706Z"
+    "updated_at": "2026-12-01T09:57:47.481Z"
   },
   {
     "id": "1795540908595-25c54be7",
