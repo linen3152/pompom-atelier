@@ -1879,5 +1879,23 @@
     "imageFile": "1796187980916-16a9e505.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187982286-44e34bb2.jpg",
     "imageFile2": "1796187982286-44e34bb2.jpg"
+  },
+  {
+    "id": "1796188055341-b13cb115",
+    "name": "遇",
+    "desc": "波浪+毛球",
+    "category": "hat",
+    "subcategory": "rabbit",
+    "price": 1600,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟35",
+    "newUntil": null,
+    "created_at": "2026-12-02T05:07:35.341Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188055360-ceebffeb.jpg",
+    "imageFile": "1796188055360-ceebffeb.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188056919-8aefc7ff.jpg",
+    "imageFile2": "1796188056919-8aefc7ff.jpg"
   }
 ]
