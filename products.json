@@ -1608,5 +1608,23 @@
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796014355102-38b60d71.jpg",
     "imageFile2": "1796014355102-38b60d71.jpg",
     "updated_at": "2026-12-01T09:59:54.865Z"
+  },
+  {
+    "id": "1796186697242-b6887255",
+    "name": "橘子海",
+    "desc": "",
+    "category": "hat",
+    "subcategory": "sheep",
+    "price": 1400,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟 26",
+    "newUntil": null,
+    "created_at": "2026-12-02T04:44:57.243Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186697281-9d4826c6.jpg",
+    "imageFile": "1796186697281-9d4826c6.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186698922-cfd60113.jpg",
+    "imageFile2": "1796186698922-cfd60113.jpg"
   }
 ]
