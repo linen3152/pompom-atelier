@@ -1742,7 +1742,7 @@
   {
     "id": "1796187330235-2c33d18f",
     "name": "雲端",
-    "desc": "波浪+流蘇",
+    "desc": "平款+流蘇",
     "category": "hat",
     "subcategory": "fox",
     "price": 1400,
@@ -1755,7 +1755,8 @@
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187330245-9aadaf3f.jpg",
     "imageFile": "1796187330245-9aadaf3f.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187331720-7857c5a7.jpg",
-    "imageFile2": "1796187331720-7857c5a7.jpg"
+    "imageFile2": "1796187331720-7857c5a7.jpg",
+    "updated_at": "2026-12-02T18:02:13.144Z"
   },
   {
     "id": "1796187433781-53a075d1",
