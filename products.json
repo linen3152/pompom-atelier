@@ -1825,5 +1825,23 @@
     "imageFile": "1796187679064-9d4ab0d7.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187680825-40365e64.jpg",
     "imageFile2": "1796187680825-40365e64.jpg"
+  },
+  {
+    "id": "1796187759876-ba019b3a",
+    "name": "晨",
+    "desc": "波浪+辮子",
+    "category": "hat",
+    "subcategory": "rabbit",
+    "price": 1500,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟32",
+    "newUntil": null,
+    "created_at": "2026-12-02T05:02:39.876Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187759896-be0f6050.jpg",
+    "imageFile": "1796187759896-be0f6050.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187761424-3a0769fd.jpg",
+    "imageFile2": "1796187761424-3a0769fd.jpg"
   }
 ]
