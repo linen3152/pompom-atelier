@@ -1708,7 +1708,7 @@
     "category": "hat",
     "subcategory": "bucket",
     "price": 900,
-    "sizes": "",
+    "sizes": "頭圍62cm/帽深23cm",
     "stock": 0,
     "note": "🌟31",
     "newUntil": null,
@@ -1717,7 +1717,8 @@
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187177581-da2346f4.jpg",
     "imageFile": "1796187177581-da2346f4.jpg",
     "image2": null,
-    "imageFile2": null
+    "imageFile2": null,
+    "updated_at": "2026-12-02T17:57:07.641Z"
   },
   {
     "id": "1796187253896-a872f64a",
