@@ -1753,5 +1753,23 @@
     "imageFile": "1796187330245-9aadaf3f.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187331720-7857c5a7.jpg",
     "imageFile2": "1796187331720-7857c5a7.jpg"
+  },
+  {
+    "id": "1796187433781-53a075d1",
+    "name": "深夜",
+    "desc": "長毛+流蘇",
+    "category": "hat",
+    "subcategory": "fox",
+    "price": 1600,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟35",
+    "newUntil": null,
+    "created_at": "2026-12-02T04:57:13.781Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187433801-af84d931.jpg",
+    "imageFile": "1796187433801-af84d931.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187435292-2d25352c.jpg",
+    "imageFile2": "1796187435292-2d25352c.jpg"
   }
 ]
