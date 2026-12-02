@@ -1689,7 +1689,7 @@
     "category": "hat",
     "subcategory": "bucket",
     "price": 900,
-    "sizes": "小兜帽帽型",
+    "sizes": "頭圍60cm/帽深20cm",
     "stock": 0,
     "note": "🌟30",
     "newUntil": null,
@@ -1698,7 +1698,8 @@
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187101836-d85486f6.jpg",
     "imageFile": "1796187101836-d85486f6.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187103237-18267481.jpg",
-    "imageFile2": "1796187103237-18267481.jpg"
+    "imageFile2": "1796187103237-18267481.jpg",
+    "updated_at": "2026-12-02T17:56:27.441Z"
   },
   {
     "id": "1796187177565-08d4e097",
