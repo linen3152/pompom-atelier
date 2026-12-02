@@ -1915,5 +1915,23 @@
     "imageFile": "1796188114358-04962c80.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188115902-1aae6fc8.jpg",
     "imageFile2": "1796188115902-1aae6fc8.jpg"
+  },
+  {
+    "id": "1796188175616-e5f09f5e",
+    "name": "夢幻",
+    "desc": "平款+流蘇",
+    "category": "hat",
+    "subcategory": "rabbit",
+    "price": 1400,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟",
+    "newUntil": null,
+    "created_at": "2026-12-02T05:09:35.616Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188175622-1c8d0e80.jpg",
+    "imageFile": "1796188175622-1c8d0e80.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188177023-dd8a027d.jpg",
+    "imageFile2": "1796188177023-dd8a027d.jpg"
   }
 ]
