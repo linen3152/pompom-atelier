@@ -1612,7 +1612,7 @@
   {
     "id": "1796186697242-b6887255",
     "name": "橘子海",
-    "desc": "",
+    "desc": "平款+流蘇",
     "category": "hat",
     "subcategory": "sheep",
     "price": 1400,
@@ -1625,6 +1625,7 @@
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186697281-9d4826c6.jpg",
     "imageFile": "1796186697281-9d4826c6.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186698922-cfd60113.jpg",
-    "imageFile2": "1796186698922-cfd60113.jpg"
+    "imageFile2": "1796186698922-cfd60113.jpg",
+    "updated_at": "2026-12-02T04:45:20.325Z"
   }
 ]
