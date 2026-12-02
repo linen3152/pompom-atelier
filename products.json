@@ -1896,14 +1896,15 @@
     "price": 1600,
     "sizes": "小兜帽帽型",
     "stock": 0,
-    "note": "🌟35",
+    "note": "🌟41",
     "newUntil": null,
     "created_at": "2026-12-02T05:07:35.341Z",
     "salePrice": null,
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188055360-ceebffeb.jpg",
     "imageFile": "1796188055360-ceebffeb.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188056919-8aefc7ff.jpg",
-    "imageFile2": "1796188056919-8aefc7ff.jpg"
+    "imageFile2": "1796188056919-8aefc7ff.jpg",
+    "updated_at": "2026-12-02T17:54:17.555Z"
   },
   {
     "id": "1796188114339-80aab880",
