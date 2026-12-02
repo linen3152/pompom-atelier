@@ -1627,5 +1627,23 @@
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186698922-cfd60113.jpg",
     "imageFile2": "1796186698922-cfd60113.jpg",
     "updated_at": "2026-12-02T04:45:20.325Z"
+  },
+  {
+    "id": "1796186801001-3dd34b24",
+    "name": "桃枝",
+    "desc": "平款+辮子",
+    "category": "hat",
+    "subcategory": "sheep",
+    "price": 1200,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟27",
+    "newUntil": null,
+    "created_at": "2026-12-02T04:46:41.001Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186801019-d703221d.jpg",
+    "imageFile": "1796186801019-d703221d.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186802504-dd7e85db.jpg",
+    "imageFile2": "1796186802504-dd7e85db.jpg"
   }
 ]
