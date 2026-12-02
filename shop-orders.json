@@ -96,8 +96,9 @@
     "shipping": 38,
     "total": 1037,
     "payment": "cod",
-    "status": "new",
+    "status": "exported",
     "note": "偏愛大地色系、或粉嫩色系（淡綠、粉紅、粉紫等）",
-    "created_at": "2026-12-01T16:19:07.256Z"
+    "created_at": "2026-12-01T16:19:07.256Z",
+    "updated_at": "2026-12-02T13:28:28.376Z"
   }
 ]
