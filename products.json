@@ -1789,5 +1789,23 @@
     "imageFile": "1796187502298-489b1ccd.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187503947-e3fe9d49.jpg",
     "imageFile2": "1796187503947-e3fe9d49.jpg"
+  },
+  {
+    "id": "1796187598857-aa69f715",
+    "name": "初",
+    "desc": "波浪款+流蘇",
+    "category": "hat",
+    "subcategory": "fox",
+    "price": 1800,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟40",
+    "newUntil": null,
+    "created_at": "2026-12-02T04:59:58.857Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187598865-b96fcbc7.jpg",
+    "imageFile": "1796187598865-b96fcbc7.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796187600305-9a18c4cd.jpg",
+    "imageFile2": "1796187600305-9a18c4cd.jpg"
   }
 ]
