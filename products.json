@@ -1663,5 +1663,23 @@
     "imageFile": "1796186908617-222671a9.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186910524-ca0b55fe.jpg",
     "imageFile2": "1796186910524-ca0b55fe.jpg"
+  },
+  {
+    "id": "1796186976004-8d1058b6",
+    "name": "薄荷生巧",
+    "desc": "平款+流蘇",
+    "category": "hat",
+    "subcategory": "sheep",
+    "price": 1500,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟29",
+    "newUntil": null,
+    "created_at": "2026-12-02T04:49:36.004Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186976019-c0bd95ce.jpg",
+    "imageFile": "1796186976019-c0bd95ce.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186977636-c79c3c89.jpg",
+    "imageFile2": "1796186977636-c79c3c89.jpg"
   }
 ]
