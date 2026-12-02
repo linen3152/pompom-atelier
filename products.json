@@ -1897,5 +1897,23 @@
     "imageFile": "1796188055360-ceebffeb.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188056919-8aefc7ff.jpg",
     "imageFile2": "1796188056919-8aefc7ff.jpg"
+  },
+  {
+    "id": "1796188114339-80aab880",
+    "name": "邦尼",
+    "desc": "平款+流蘇",
+    "category": "hat",
+    "subcategory": "rabbit",
+    "price": 1500,
+    "sizes": "小兜帽帽型",
+    "stock": 0,
+    "note": "🌟36",
+    "newUntil": null,
+    "created_at": "2026-12-02T05:08:34.339Z",
+    "salePrice": null,
+    "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188114358-04962c80.jpg",
+    "imageFile": "1796188114358-04962c80.jpg",
+    "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188115902-1aae6fc8.jpg",
+    "imageFile2": "1796188115902-1aae6fc8.jpg"
   }
 ]
