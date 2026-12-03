@@ -1655,15 +1655,16 @@
     "subcategory": "bear",
     "price": 1400,
     "sizes": "小兜帽帽型",
-    "stock": 0,
+    "stock": 1,
     "note": "🌟28",
-    "newUntil": null,
+    "newUntil": "2026-12-10T09:53:29.456Z",
     "created_at": "2026-12-02T04:48:28.598Z",
     "salePrice": null,
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186908617-222671a9.jpg",
     "imageFile": "1796186908617-222671a9.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186910524-ca0b55fe.jpg",
-    "imageFile2": "1796186910524-ca0b55fe.jpg"
+    "imageFile2": "1796186910524-ca0b55fe.jpg",
+    "updated_at": "2026-12-03T09:53:29.667Z"
   },
   {
     "id": "1796186976004-8d1058b6",
