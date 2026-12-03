@@ -1636,16 +1636,16 @@
     "subcategory": "sheep",
     "price": 1300,
     "sizes": "小兜帽帽型",
-    "stock": 0,
+    "stock": 1,
     "note": "🌟27",
-    "newUntil": null,
+    "newUntil": "2026-12-10T09:53:56.395Z",
     "created_at": "2026-12-02T04:46:41.001Z",
     "salePrice": null,
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186801019-d703221d.jpg",
     "imageFile": "1796186801019-d703221d.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796186802504-dd7e85db.jpg",
     "imageFile2": "1796186802504-dd7e85db.jpg",
-    "updated_at": "2026-12-02T18:11:45.518Z"
+    "updated_at": "2026-12-03T09:53:56.586Z"
   },
   {
     "id": "1796186908598-29229360",
