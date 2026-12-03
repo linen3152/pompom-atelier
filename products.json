@@ -1902,16 +1902,16 @@
     "subcategory": "rabbit",
     "price": 1600,
     "sizes": "小兜帽帽型",
-    "stock": 0,
+    "stock": 1,
     "note": "🌟41",
-    "newUntil": null,
+    "newUntil": "2026-12-10T09:55:55.030Z",
     "created_at": "2026-12-02T05:07:35.341Z",
     "salePrice": null,
     "image": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188055360-ceebffeb.jpg",
     "imageFile": "1796188055360-ceebffeb.jpg",
     "image2": "https://raw.githubusercontent.com/linen3152/pompom-atelier/main/images/1796188056919-8aefc7ff.jpg",
     "imageFile2": "1796188056919-8aefc7ff.jpg",
-    "updated_at": "2026-12-02T17:54:17.555Z"
+    "updated_at": "2026-12-03T09:55:55.313Z"
   },
   {
     "id": "1796188114339-80aab880",
